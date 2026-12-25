@@ -1,0 +1,10 @@
+{
+  "name": "Al-Quran BD",
+  "short_name": "Al-Quran BD",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f3",
+  "theme_color": "#123c30",
+  "description": "Read the Quran with Bengali and English translations."
+}
